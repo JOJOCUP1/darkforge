@@ -1,0 +1,41 @@
+[
+  {
+    "file": "01-Foundry-Hybrid.wav",
+    "sample_rate": 48000,
+    "bits": 24,
+    "channels": 2,
+    "frames": 1298028,
+    "seconds": 27.04225,
+    "peak_dbfs": -4.8657205877903325,
+    "rms_dbfs": -10.97804821169853,
+    "clipped_samples": 0,
+    "dc_left": 0.000789597563412575,
+    "dc_right": 0.0007760033165312315
+  },
+  {
+    "file": "02-Acid-Pressure.wav",
+    "sample_rate": 48000,
+    "bits": 24,
+    "channels": 2,
+    "frames": 631233,
+    "seconds": 13.1506875,
+    "peak_dbfs": -5.30976247843623,
+    "rms_dbfs": -11.594341920268839,
+    "clipped_samples": 0,
+    "dc_left": 0.0005040798179656475,
+    "dc_right": 0.0008856297189711156
+  },
+  {
+    "file": "03-Iron-Ritual.wav",
+    "sample_rate": 48000,
+    "bits": 24,
+    "channels": 2,
+    "frames": 606316,
+    "seconds": 12.631583333333333,
+    "peak_dbfs": -4.155408339501042,
+    "rms_dbfs": -10.121522405601642,
+    "clipped_samples": 0,
+    "dc_left": -0.00025660257328970567,
+    "dc_right": 0.0005226133938568791
+  }
+]

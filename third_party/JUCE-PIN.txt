@@ -1,0 +1,6 @@
+JUCE 8.0.12
+Upstream commit: 29396c22c93392d6738e021b83196283d6e4d850
+Source: https://github.com/juce-framework/JUCE/tree/8.0.12
+The package includes framework modules, extras/Build and top-level build/license files.
+Unused demo apps and their sample recordings are omitted. Compiled sources are unmodified.
+DARKFORGE builds with JUCE_BUILD_EXAMPLES=OFF and JUCE_BUILD_EXTRAS=OFF.

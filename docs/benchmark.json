@@ -1,0 +1,12 @@
+{
+  "sample_rate": 48000,
+  "block_frames": 128,
+  "tracks": 6,
+  "blocks": 12000,
+  "mean_us": 105.260,
+  "p99_us": 279.900,
+  "max_us": 545.300,
+  "deadline_us": 2666.667,
+  "blocks_over_deadline": 0,
+  "scope": "CPU render calls on this host; no audio device or driver exercised"
+}

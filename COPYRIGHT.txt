@@ -1,0 +1,6 @@
+DARKFORGE original application source
+Copyright (c) 2026 DARKFORGE contributors.
+Licensed under the GNU Affero General Public License, version 3.
+See LICENSE.txt for full terms. There is no warranty.
+Third-party framework source retains its own copyrights and notices.
+The application does not claim ownership of music or projects created by users.
